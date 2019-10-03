@@ -1,20 +1,20 @@
 # Welcome to Gary's wiki for HTML & CSS training! Gary's instruction includes HTML and CSS files on the following subjects:  
 ***
 
-1. Creating paragraphs
-2. Creating Headings
-3. Specifying Fonts
+1. Creating _Paragraphs_
+2. Creating _Headings_
+3. Specifying _Fonts_
 4. Linking CSS files to HTML files
 5. Specifying Font Size
 6. Creating CSS Classes
-7. Defining classes not toed to an html element
+7. Defining classes not tied to an html element
 8. Changing font weights
 9. Changing font styles
-10. Using a <span> tag to change font styles mid paragraph
+10. Using a _Span _tag to change font styles mid-paragraph
 11. Changing font colors
 12. Changing letter spacing
 13. Aligning text with the text-align property
-14. Indenting text with the <text-indent> tag, and using the _blockquote _tag
+14. Indenting text with the _text-indent_ tag, and using the _blockquote _tag
 15. Adding margins around headers and text
 16. Adding borders around html elements
 17. Adding padding around html elements
