@@ -1,4 +1,3 @@
-[Side Bar](ASWTL.wiki/_sidebar.md)
 # Welcome to Gary's wiki for HTML & CSS training! Gary's instruction includes HTML and CSS files on the following subjects:  
 ***
 
