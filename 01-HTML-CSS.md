@@ -1,7 +1,7 @@
 # Welcome to Gary's wiki for HTML & CSS training! Gary's instruction includes HTML and CSS files on the following subjects:  
 ***
 
-1. Creating Paragraphs #2
+1. Creating Paragraphs https://github.com/cgrupp-55/ASWTL/issues/4
 2. Creating Headings
 3. Specifying Fonts_
 4. Linking CSS files to HTML files
